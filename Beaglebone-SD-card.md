@@ -9,11 +9,21 @@ Beaglebone white with Audio Cape rev. A.
 1. Download an official Debian image and put it onto an micro SD card. I recommend going with a console image but the desktop image should work as well. I have tested the following releases:
     * [2014-09-03](http://elinux.org/Beagleboard:BeagleBoneBlack_Debian#2014-09-03)
 2. Boot up the SD card and expand the file system if necessary using the `/opt/scripts/tools/grow_partition.sh` utility.
-3. Enable UART1 by adding the following line to /boot/uEnv.txt:
-    `cape_enable=capemgr.enable_partno=BB-UART1`
-4. Check that there is now both a `/dev/ttyO0` and a `/dev/ttyO1`
-5. Check that the audio cape has been loaded using:
-    `cat /proc/asound/cards`
-   If the audio cape has not been loaded the device tree overlay may need to be enabled manually in `/boot/uEnv.txt`
 
+3. Enable UART1 by adding the following line to /boot/uEnv.txt:
+    
+    `cape_enable=capemgr.enable_partno=BB-UART1`
+
+4. Check that there is now both a `/dev/ttyO0` and a `/dev/ttyO1`
+
+5. Check that the audio cape has been loaded using:
+    
+    `cat /proc/asound/cards`
+    
+    If the audio cape has not been loaded the device tree overlay may need to be enabled manually in `/boot/uEnv.txt`
+
+6. Update the installed packages to their latest version using:
+    
+    `$ sudo apt-get update
+    $ sudo apt-get upgrade`
 
