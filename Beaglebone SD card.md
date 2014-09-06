@@ -1,6 +1,6 @@
 This page describes how to prepare an SD card for the Beaglebone containing the IC-706 remote applications. We use an official Debian armhf distribution for Beaglebone as a starting point and add the necessary software and configuration.
 
-## Tested boards
+## Tested board configurations
 
 * [Beaglebone White](http://elinux.org/BeagleBone) with [Audio Cape rev. A](http://elinux.org/CircuitCo:Audio_Cape_RevA).
 
@@ -32,3 +32,7 @@ This page describes how to prepare an SD card for the Beaglebone containing the 
 7. Install additional packages:
 
     <pre><code>$ sudo apt-get install git gcc g++</code></pre>
+
+## Install ic706-remote software
+
+_TBD_
