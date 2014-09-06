@@ -2,7 +2,7 @@ This page describes how to prepare an SD card for the Beaglebone containing the 
 
 ## Tested boards
 
-Beaglebone white with Audio Cape rev. A.
+* [Beaglebone White](http://elinux.org/BeagleBone) with [Audio Cape rev. A](http://elinux.org/CircuitCo:Audio_Cape_RevA).
 
 ## Prepare SD card with the OS
 
