@@ -18,12 +18,17 @@ Beaglebone white with Audio Cape rev. A.
 
 5. Check that the audio cape has been loaded using:
     
-    `cat /proc/asound/cards`
-    
+    <pre><code>debian@beaglebone:~$ cat /proc/asound/cards
+    0 [EVM            ]: DA830_EVM - DA830 EVM
+                         DA830 EVM</code></pre>
+
     If the audio cape has not been loaded the device tree overlay may need to be enabled manually in `/boot/uEnv.txt`
 
 6. Update the installed packages to their latest version using:
     
-    `$ sudo apt-get update
-    $ sudo apt-get upgrade`
+    <pre><code>$ sudo apt-get update  
+    $ sudo apt-get upgrade</code></pre>
 
+7. Install additional packages:
+
+    <pre><code>$ sudo apt-get install git gcc g++</code></pre>
