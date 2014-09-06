@@ -11,5 +11,9 @@ Beaglebone white with Audio Cape rev. A.
 2. Boot up the SD card and expand the file system if necessary using the `/opt/scripts/tools/grow_partition.sh` utility.
 3. Enable UART1 by adding the following line to /boot/uEnv.txt:
     `cape_enable=capemgr.enable_partno=BB-UART1`
+4. Check that there is now both a `/dev/ttyO0` and a `/dev/ttyO1`
+5. Check that the audio cape has been loaded using:
+    `cat /proc/asound/cards`
+   If the audio cape has not been loaded the device tree overlay may need to be enabled manually in `/boot/uEnv.txt`
 
 
