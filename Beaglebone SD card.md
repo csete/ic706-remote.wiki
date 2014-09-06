@@ -29,7 +29,7 @@ This page describes how to prepare an SD card for the Beaglebone containing the 
     <pre><code>$ sudo apt-get update  
     $ sudo apt-get upgrade</code></pre>
 
-7. Install additional packages:
+7. Install additional packages required during development:
 
     <pre><code>$ sudo apt-get install git gcc g++ vim alsa-utils</code></pre>
 
