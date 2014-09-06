@@ -31,7 +31,8 @@ This page describes how to prepare an SD card for the Beaglebone containing the 
 
 7. Install additional packages:
 
-    <pre><code>$ sudo apt-get install git gcc g++</code></pre>
+    <pre><code>$ sudo apt-get install git gcc g++ vim alsa-utils</code></pre>
+
 
 ## Install ic706-remote software
 
