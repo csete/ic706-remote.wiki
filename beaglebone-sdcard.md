@@ -1,0 +1,11 @@
+This page describes how to prepare an SD card for the Beaglebone containing the IC-706 remote applications. We use an official Debian armhf distribution for Beaglebone as a starting point and add the necessary software and configuration.
+
+# Prepare SD card with the OS
+
+1. Download an official Debian image and put it onto an micro SD card. I recommend going with a console image but the desktop image should work as well. I have tested the following releases:
+    * [2014-09-03](http://elinux.org/Beagleboard:BeagleBoneBlack_Debian#2014-09-03)
+2. Boot up the SD card and expand the file system if necessary.
+3. Enable UART1 by adding the following line to /boot/uEnv.txt:
+    `cape_enable=capemgr.enable_partno=BB-UART1`
+
+
