@@ -30,13 +30,9 @@ This page describes how to prepare an SD card for the Beaglebone containing the 
     <pre><code>$ sudo apt-get update  
     $ sudo apt-get upgrade</code></pre>
 
-7. Install additional packages required during development:
+7. [Upgrade the Debian system](http://www.oz9aec.net/index.php/beaglebone/505-gstreamer-14-on-the-beaglebone) to Debian Jessie (tenting)
 
-    <pre><code>$ sudo apt-get install git gcc g++ vim alsa-utils</code></pre>
-
-8. [Upgrade the Debian system](http://www.oz9aec.net/index.php/beaglebone/505-gstreamer-14-on-the-beaglebone) to Debian Jessie (tenting)
-
-9. Install Gstreamer 1.4 (note the extra space needed on the SD card):
+8. Install Gstreamer 1.4 (note the extra space needed on the SD card):
 
     <pre><code>$ sudo apt-get install \
           libgstreamer1.0-0 \
@@ -52,7 +48,12 @@ This page describes how to prepare an SD card for the Beaglebone containing the 
     After this operation, 312 MB of additional disk space will be used.
     </code></pre>
 
-10. Optionally, run <code>gst-inspect-1.0</code> to check that the gstreamer installation is ok. The command will list all available elements and features. You should see no errors.
+9. Optionally, run <code>gst-inspect-1.0</code> to check that the gstreamer installation is ok. The command will list all available elements and features. You should see no errors.
+
+10. Install additional packages used during development:
+
+    <pre><code>$ sudo apt-get install git gcc g++ vim alsa-utils</code></pre>
+
 
 ## Install ic706-remote software
 
