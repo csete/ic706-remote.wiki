@@ -50,9 +50,9 @@ This page describes how to prepare an SD card for the Beaglebone containing the 
 
 9. Optionally, run <code>gst-inspect-1.0</code> to check that the gstreamer installation is ok. The command will list all available elements and features. You should see no errors.
 
-10. Install additional packages used during development:
+10. Optionally, install additional packages used during development:
 
-    <pre><code>$ sudo apt-get install git gcc g++ vim alsa-utils</code></pre>
+    <pre><code>$ sudo apt-get install git gcc g++ vim alsa-utils libasound2-dev sox</code></pre>
 
 
 ## Install ic706-remote software
