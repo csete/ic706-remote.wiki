@@ -1,4 +1,4 @@
-** NEEDS TO BE UPDATED **
+**NEEDS TO BE UPDATED**
 
 This page describes how to prepare an SD card for the Beaglebone containing the IC-706 remote applications. We use an official Debian armhf distribution for Beaglebone as a starting point and add the necessary software and configuration.
 
